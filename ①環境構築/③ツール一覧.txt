@@ -1,0 +1,12 @@
+#講義で使用するソフト（Mac 用）
+
+①Python 3.12.10(VSCode で使用。データベースの SQLite は Python に組み込み済み。公式サイトから取得。setup.sh は自動で取得する)
+	python-3.12.10-macos11.pkg（macOS 64-bit universal2 installer。Intel / Apple シリコン共通）
+	https://www.python.org/downloads/release/python-31210/
+	https://www.python.org/ftp/python/3.12.10/python-3.12.10-macos11.pkg
+
+②Visual Studio Code
+	VSCode-darwin-universal.zip（Mac 用 Universal。公式サイトの最新版。setup.sh は最新版を自動で取得する）
+	https://code.visualstudio.com/download
+
+【注意】フォルダのパスにスペース・特殊文字があるとトラブルが発生しやすい

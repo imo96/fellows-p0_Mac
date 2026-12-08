@@ -1,0 +1,5 @@
+# sh must keep LF line endings (CRLF breaks bash on Mac). sql is UTF-8, do not convert.
+*.sh text eol=lf
+*.sql -text
+*.txt -text
+*.sqlite3 binary

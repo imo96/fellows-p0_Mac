@@ -1,0 +1,38 @@
+１．資材をインストール
+	[③ツール一覧.txt]にある資材をインストールします
+	※ setup.sh で以下を一括インストールできます(使い方は「②一括セットアップの使い方.txt」)。
+　　一括セットアップで「失敗」となったツールは、以下の手順で手動でインストールしてください。
+
+ -Python
+	公式サイト(https://www.python.org/downloads/release/python-31210/)の「macOS 64-bit universal2 installer」(python-3.12.10-macos11.pkg)をダウンロードしてダブルクリックし、画面の指示どおり「続ける」→「同意する」→「インストール」で進める
+	→ 途中で Mac のログインパスワードを求められたら入力する
+	→ インストール後、ターミナルで python3 --version と入力し、Python 3.12.10 が表示されることを確認
+	　（Mac では python ではなく python3 と入力します。macOS 標準の python3 は 3.9 のため、3.12 と表示されない場合はターミナルを一度終了して開き直してください）
+	※ データベース(SQLite)は Python に組み込まれているため、別にインストールする必要はありません。
+
+ -VSCode
+	公式サイト(https://code.visualstudio.com/download)の「Mac」(Universal)をダウンロードする
+	→ ダウンロードした zip を展開してできた「Visual Studio Code.app」を、Finder の［アプリケーション］フォルダにドラッグする
+	→ ［アプリケーション］フォルダから Visual Studio Code を起動する（初回は「インターネットからダウンロードされたアプリケーションです」と出るので［開く］）
+	★code コマンドの登録（【重要】ターミナルから code . と入力して VSCode を開くために必須の設定）
+	• VSCode で ⌘(command) + Shift + P を押し、表示された入力欄に「shell command」と入力
+	• 「Shell Command: Install 'code' command in PATH」を選ぶ（パスワードを求められたら Mac のログインパスワードを入力）
+	★初期設定
+	• VSCodeが起動したら、画面左側にある四角いブロックが4つ並んだアイコン（Extensions / 拡張機能）をクリック
+	（１）pythonインストール
+	• 上部の検索バーに 「python」 と入力
+	• Microsoft公式が提供している 「Python」（作者名：Microsoft）の「インストール」
+	（２）日本語化
+	• 上部の検索バーに 「Japanese」 と入力
+	• 一番上に表示される 「Japanese Language Pack for Visual Studio Code」（Microsoft公式）の 「インストール」
+	• インストールが完了すると、画面右下に「Change Language and Restart」という青いボタンが表示されるので、それをクリック
+	• VSCodeが自動で再起動し、画面が日本語に切り替わる
+
+
+２．データベース(SQLite)
+	データベースを新しく作る作業はありません(完成済みのファイルを配置します)。
+	setup.sh がホームフォルダに fellowsapp フォルダ（~/fellowsapp）を作り、「myappdb.sqlite3」(商品・注文・ユーザーのテーブルと初期データが入った 1 ファイル)を置きます。
+	手動で行う場合は、ターミナルで次のように入力します（①環境構築 フォルダの中で実行。「cd 」と入力して ①環境構築 フォルダをターミナルにドラッグ＆ドロップし、return キーで移動できます）。
+		mkdir -p ~/fellowsapp
+		cp 商品関連テーブル/myappdb.sqlite3 ~/fellowsapp/
+	※ ~ はホームフォルダ（/Users/ユーザー名）のことです。Finder では［移動］→［ホーム］で開けます。
